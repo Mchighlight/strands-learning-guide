@@ -1,0 +1,9 @@
+# Checked on 2026-12-20 with Python 3.13
+strands-agents[anthropic,openai,ollama]==1.70.0
+mcp>=2.3,<2.4                 # lesson 3 (strands 1.70 is tested with mcp 2.3)
+fastapi                       # lesson 4
+uvicorn                       # lesson 4
+httpx                         # lesson 4 test client
+strands-agents-evals==1.14.0  # lesson 12
+bedrock-agentcore==1.30.0     # lesson 13
+pytest
